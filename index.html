@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martin Muli | Cybersecurity Portfolio</title>
+    <style>
+        :root {
+            --primary-dark: #1a252f; 
+            --accent-blue: #2c3e50;  
+            --link-hover: #3498db;
+            --text-main: #333333;
+            --bg-light: #f4f7f6;
+        }
+
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.8; 
+            color: var(--text-main); 
+            margin: 0; padding: 0; 
+            background-color: var(--bg-light); 
+            scroll-behavior: smooth;
+        }
+
+        header { 
+            background: var(--primary-dark); 
+            color: white; 
+            padding: 5rem 1.5rem; 
+            text-align: center; 
+        }
+
+        nav { 
+            background: var(--accent-blue); 
+            padding: 1rem; 
+            text-align: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav a { 
+            color: #ecf0f1; 
+            margin: 0 15px; 
+            text-decoration: none; 
+            font-weight: 600; 
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--link-hover); }
+
+        .container { 
+            max-width: 900px; 
+            margin: 3rem auto; 
+            padding: 3rem; 
+            background: white; 
+            border-radius: 15px; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+        }
+
+        h2 { border-bottom: 3px solid var(--link-hover); padding-bottom: 10px; color: var(--primary-dark); }
+
+        .skills-container { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+        .skill-tag { 
+            background: #e1e8ed; 
+            color: var(--accent-blue); 
+            padding: 5px 15px; 
+            border-radius: 20px; 
+            font-size: 0.9rem; 
+            font-weight: bold; 
+        }
+
+        .project-card {
+            background: #fdfdfd;
+            border: 1px solid #eee;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: var(--link-hover);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        footer { text-align: center; padding: 3rem; color: #7f8c8d; }
+
+        @media (max-width: 600px) {
+            .container { margin: 1rem; padding: 1.5rem; }
+            nav a { display: inline-block; margin: 5px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Martin Muli</h1>
+        <p style="font-size: 1.4rem; font-style: italic; opacity: 0.8;">Cybersecurity Specialist | Tech Innovator</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#pitch">Pitch</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="container" id="about">
+        <h2>About Me</h2>
+        <p>I am a tech innovator from Nakuru, Kenya, dedicated to securing Africa’s digital future. My work focuses on <strong>Cybersecurity</strong> and building secure, scalable platforms to address the employment crisis for university graduates in Kenya. I combine a disciplined technical approach with a passion for social impact.</p>
+        
+        <h3>Core Skills</h3>
+        <div class="skills-container">
+            <span class="skill-tag">Cybersecurity</span>
+            <span class="skill-tag">Software Engineering</span>
+            <span class="skill-tag">Network Security</span>
+            <span class="skill-tag">Agile Project Management</span>
+            <span class="skill-tag">Data Privacy</span>
+        </div>
+    </section>
+
+    <section class="container" id="projects">
+        <h2>Key Projects</h2>
+        <div class="project-card">
+            <h3>Secure Employment Platform</h3>
+            <p>A software-based solution designed to help graduates in Nakuru and Nairobi find entry-level opportunities while ensuring user data integrity through robust security protocols.</p>
+        </div>
+    </section>
+
+    <section class="container" id="pitch">
+        <h2>Elevator Pitch</h2>
+        <div style="text-align: center; padding: 40px; border: 2px dashed #ccc; border-radius: 10px;">
+            <p>Professional pitch video coming soon for Final Milestone Review.</p>
+        </div>
+    </section>
+
+    <section class="container" id="contact">
+        <h2>Let's Connect</h2>
+        <p>I am always looking to collaborate on secure tech solutions.</p>
+        <p><strong>Email:</strong> <a href="mailto:mulimm00@gmail.com" style="color: var(--link-hover);">mulimm00@gmail.com</a></p>
+        <p><strong>LinkedIn:</strong> <a href="#" style="color: var(--link-hover);">View My Profile</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Martin Muli | Built for ALX Professional Foundations</p>
+    </footer>
+
+</body>
+              </html>
+              
